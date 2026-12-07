@@ -1,0 +1,35 @@
+# Build outputs and generated bundles
+/build/
+/build-*/
+/cmake-build-*/
+/DerivedData/
+/dist/
+/artifacts/
+*.dSYM/
+*.xcarchive/
+*.plugin/
+
+# Dependency and tool caches
+/_deps/
+/.cache/
+/CMakeFiles/
+/CMakeCache.txt
+
+# macOS/editor temporary files
+.DS_Store
+*.swp
+*.swo
+*.xcuserstate
+*.xcuserdatad/
+
+# Private runtime/configuration data
+.env
+.env.*
+*.log
+logs/
+obs-studio/
+
+# Credentials and private OBS state (never commit these)
+*.streamkey
+*.credentials
+secrets/
